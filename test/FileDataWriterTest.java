@@ -71,5 +71,11 @@ public class FileDataWriterTest {
         }
     }
 
+    @Test
+    public void testCanWriteToFileJavaIO(){
+        String fileLocation = "/home/semi/Documents/Semicolon/Phase_Two/Intelij Projects/JavaIO/src/output/folderOne/data.txt";
+        FileDataWriter.writeDataToFile("Asaru hipa",fileLocation);
+    }
+
 }
 
