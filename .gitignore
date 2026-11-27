@@ -38,4 +38,4 @@ tmp/
 *.bak
 .idea/
 *.iml
-config.bat
+.vscode/
